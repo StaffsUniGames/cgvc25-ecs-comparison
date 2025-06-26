@@ -1,0 +1,30 @@
+# Run-time Performance Comparison of Sparse-set and Archetype Entity-Component Systems
+*Louis Cox[^1], Benjamin Williams[^1], Jay Vickers[^1], Davin Ward[^1] & Christopher Headleand[^1]*
+
+*A paper submitted to [CGVC 2025 ](https://cgvc.org.uk/CGVC2025/)*[^2]
+
+<p>
+<img height="300" src="repo-assets/weave.jpg">
+<img height="300" src="repo-assets/graph.jpg">
+</p>
+
+
+
+| | |
+|---|---|
+| **Note** | This repository contains the two prototype implementations mentioned in the paper. However, the underlying ECS engine, [Weave ECS](https://github.com/LouisCox14/Weave-ECS/), continues to be developed by [Louis Cox](https://louiscox.dev/). If you are interested in an optimal, bespoke ECS, you should try out [Weave](https://github.com/LouisCox14/Weave-ECS/)! |
+
+[^1]: Staffordshire Games Institute; School of Digital, Technologies, Innovation and Business; University of Staffordshire, UK.
+[^2]: The 42nd Computer Graphics & Visual Computing Conference (CGVC)
+
+## Abstract
+*Entity-Component System (ECS) architectures have emerged as a powerful alternative to traditional object-oriented solutions in video games and real-time simulations. However, different ECS implementations present distinct trade-offs between iteration speed and modification costs. Despite its growing adoption, a comparative analysis on the performance characteristics of ECS implementation types has yet to be conducted. This study compares the performance of two widely-used ECS implementations: sparse-set and archetype-based. To facilitate this, an implementation of each architecture was developed in C++20 and their performance was examined in terms of iteration speed and entity modification costs. The results show sparse-set ECSes enable cheaper entity modifications but scale poorly during iteration, while archetypes excel at large-scale iteration through cache efficiency but incur higher composition change costs. These findings provide valuable and actionable guidance for developers selecting ECS architectures for their specific applications.*
+
+## This repository
+This repository serves as an open-source solution to the two ECS prototypes used in the paper. In our comparison, we compare sparse-set and archetype-based ECSes through two bespoke C++20 prototypes. These are contained in this repository.
+
+By making this project public, we strongly encourage future work and collaboration in the field of Entity-Component Systems. Please reach out to us if you are interested in working together. The second co-author of this paper, *Benjamin Williams*, is contactable via email at [b.williams@staffs.ac.uk](mailto:b.williams@staffs.ac.uk).
+
+
+## License
+The source code within this repository is released under the [MIT License](LICENSE).
