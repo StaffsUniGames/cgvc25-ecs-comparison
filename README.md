@@ -1,7 +1,7 @@
 # Run-time Performance Comparison of Sparse-set and Archetype Entity-Component Systems
-*Louis Cox[^1], Benjamin Williams[^1], Jay Vickers[^1], Davin Ward[^1] & Christopher Headleand[^1]*
+*[Louis Cox](https://louiscox.dev/) [^1], [Benjamin Williams](mailto:b.williams@staffs.ac.uk) [^1], Jay Vickers [^1], Davin Ward [^1] & Christopher Headleand [^1]*
 
-*A paper submitted to [CGVC 2025 ](https://cgvc.org.uk/CGVC2025/)*[^2]
+*A paper submitted to [CGVC 2025](https://cgvc.org.uk/CGVC2025/)[^2], subject to peer-review & acceptance*
 
 <p>
 <img height="300" src="repo-assets/weave.jpg">
@@ -35,7 +35,7 @@ As mentioned at the start of this document, this repository is an open-source pr
 |----------|-------|
 | Title | Run-time Performance Comparison of Sparse-set and Archetype Entity-Component Systems
 | Authors | L. Cox, B. Williams, J. Vickers, D. Ward & C. Headleand
-| Venue | [The 43rd Computer Graphics & Visual Computing Conference](https://cgvc.org.uk/CGVC2024/) (CGVC'25)
+| Venue | [The 43rd Computer Graphics & Visual Computing Conference](https://cgvc.org.uk/CGVC2025/) (CGVC'25)
 | Publication Year | Currently under peer-review
 | Paper link | Currently under peer-review
 | DOI | Currently under peer-review
