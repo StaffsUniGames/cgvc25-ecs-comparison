@@ -12,7 +12,7 @@
 
 | | |
 |---|---|
-| **Note** | This repository contains the two prototype implementations mentioned in the paper. However, the underlying ECS engine, [Weave ECS](https://github.com/LouisCox14/Weave-ECS/), continues to be developed by [Louis Cox](https://louiscox.dev/). If you are interested in an optimal, bespoke ECS, you should try out [Weave](https://github.com/LouisCox14/Weave-ECS/)! |
+| **Note** | This repository contains the two prototype implementations mentioned in the paper. However, the underlying ECS engine, [Weave ECS](https://github.com/LouisCox14/Weave-ECS/), continues to be developed by [Louis Cox](https://louiscox.dev/). If you are interested in an optimal, implementation-agnostic ECS framework, you should [try it out](https://github.com/LouisCox14/Weave-ECS/)! |
 
 [^1]: Staffordshire Games Institute; School of Digital, Technologies, Innovation and Business; University of Staffordshire, UK.
 [^2]: The 42nd Computer Graphics & Visual Computing Conference (CGVC)
@@ -23,7 +23,7 @@
 ## This repository
 This repository serves as an open-source solution to the two ECS prototypes used in the paper. In our comparison, we compare sparse-set and archetype-based ECSes through two bespoke C++20 prototypes. These are contained in this repository.
 
-By making this project public, we strongly encourage future work and collaboration in the field of Entity-Component Systems. Please reach out to us if you are interested in working together. The second co-author of this paper, *Benjamin Williams*, is contactable via email at [b.williams@staffs.ac.uk](mailto:b.williams@staffs.ac.uk).
+By making this project public, we strongly encourage future work and collaboration in the field of Entity-Component Systems. Please reach out to us if you are interested in working together. The first co-author of this paper, *Benjamin Williams*, is contactable via email at [b.williams@staffs.ac.uk](mailto:b.williams@staffs.ac.uk).
 
 
 ## License

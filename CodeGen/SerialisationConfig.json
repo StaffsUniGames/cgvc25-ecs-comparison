@@ -1,0 +1,9 @@
+{
+    "TargetClassesDirectory" : "../Engine",
+    "MethodsTargetFile" : "../Engine/Serialisation.h",
+    "SerialiseTag" : "SERIALISE",
+
+    "VariableTemplate" : "{0}(s, t.{1});",
+    "SerialiseTemplate" : "template<typename StreamType> requires std::derived_from<StreamType, std::ostream> static void Serialise(StreamType& s, const {0}& t) {{ {1} s << \" \"; }}",
+    "DeserialiseTemplate" : "template<typename StreamType> requires std::derived_from<StreamType, std::istream> static void Deserialise(StreamType& s, {0}& t) {{ {1} }}"
+}
