@@ -36,9 +36,9 @@ As mentioned at the start of this document, this repository is an open-source pr
 | Title | Run-time Performance Comparison of Sparse-set and Archetype Entity-Component Systems
 | Authors | L. Cox, B. Williams, J. Vickers, D. Ward & C. Headleand
 | Venue | [The 43rd Computer Graphics & Visual Computing Conference](https://cgvc.org.uk/CGVC2025/) (CGVC'25)
-| Publication Year | Currently under peer-review
-| Paper link | Currently under peer-review
-| DOI | Currently under peer-review
+| Publication Year | 2025
+| Paper link | https://diglib.eg.org/items/6e291ae6-e32c-4c21-a89b-021fd9986ede
+| DOI | [10.2312/cgvc.20251224](https://doi.org/10.2312/cgvc.20251224)
 
 
 ## License
